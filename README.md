@@ -1,7 +1,7 @@
 # 词幕通用播放器 Provider
 
 ![LSPosed](https://img.shields.io/badge/LSPosed-Module-blue)
-![Android](https://img.shields.io/badge/Android-8.1%2B-green)
+![Android](https://img.shields.io/badge/Android-12%2B-green)
 ![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)
 
 为 [词幕 Lyricon](https://github.com/tomakino/lyricon) 提供**通用播放器歌词源**的 Provider 模块。一个模块，补上状态栏歌词的最后一公里。
